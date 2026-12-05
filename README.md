@@ -1,43 +1,107 @@
 <p align="center">
-  <a href="https://github.com/YehiaSharawy">
-    <img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=30&duration=2000&pause=100&color=FFD464&center=true&vCenter=true&multiline=true&width=435&height=85&lines=Yehia+Sharawy;UAV+Avionics+R%26D+Engineer" alt="Typing SVG" />
-  </a>
-<br/>
-  <a href="mailto:yehiamostafa8@gmail.com">
-      <img src="https://img.shields.io/badge/-Email-b22222?style=flat-square&logo=gmail&logoColor=white">
-  </a>
-  <a href="https://www.linkedin.com/in/yehiasharawy/">
-    <img src="https://img.shields.io/badge/Linkedin-0181FF?style=flat-square&logo=linkedin"">
-  </a>
-  <a href="https://www.kaggle.com/yehiashaarawy">
-    <img src="https://img.shields.io/badge/Kaggle-1b1d21?style=flat-square&logo=kaggle"">
-  </a>
+  <img src="./assets/header.svg" width="100%" alt="Yehia Sharawy — Flight Software · UAV R&D Engineer" />
 </p>
 
-* 🎓 BSc in Computer Engineering @ [AASTMT](https://aast.edu/en/index.php), Graduated 2025. 
+<p align="center">
+  <a href="mailto:yehiamostafa8@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0A0A0A?style=for-the-badge&logo=gmail&logoColor=E9B44C" /></a>
+  <a href="https://www.linkedin.com/in/yehiasharawy/"><img src="https://img.shields.io/badge/LINKEDIN-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=E9B44C" /></a>
+  <a href="https://www.kaggle.com/yehiashaarawy"><img src="https://img.shields.io/badge/KAGGLE-0A0A0A?style=for-the-badge&logo=kaggle&logoColor=E9B44C" /></a>
+</p>
 
-* 🚀 Participated in the 9th Internation Competition Military Techincal College ICMTC 2025 UAV Challenge
-  
-  🥇1st place nationally, 🥈2nd place globally.
+<br/>
 
-<div align="center">
-<h1>👨‍💻 SKILLS 👨‍💻</h1>
-<img src="https://img.shields.io/badge/Java-E01F3D?style=for-the-badge&labelColor=black&logo=java&logoColor=white">
-<img src="https://img.shields.io/badge/Python-F0DB4F?style=for-the-badge&labelColor=black&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/RUST-E34F26?style=for-the-badge&logo=rust&logoColor=white">
-<img src="https://img.shields.io/badge/C++-1572B6?style=for-the-badge&logo=cplusplus&logoColor=white">
-<img src="https://img.shields.io/badge/Git-E34F26?style=for-the-badge&logo=git&logoColor=white">
-<img src="https://img.shields.io/badge/Docker-1572B6?style=for-the-badge&logo=docker&logoColor=white">
-<br />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white">
-<img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white">
-<img src="https://img.shields.io/badge/Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F">
-<img src="https://img.shields.io/badge/SVELTE-E34F26?style=for-the-badge&logo=svelte&logoColor=white">
-  
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YehiaSharawy&theme=transparent) 
+### `// MISSION`
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YehiaSharawy&theme=transparent) 
-![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YehiaSharawy&theme=transparent)
-</div>
+I build the software that lets uncrewed aircraft fly, think, and report home — from the ground control station an operator trusts, down to the real-time code running on the flight controller. Currently focused on **navigation in GPS-denied environments**.
 
+<br/>
+
+### `// ACTIVE PROGRAMS`
+
+```
+PROGRAM                         STATUS        DOMAIN
+──────────────────────────────  ────────────  ──────────────────────────────
+Visual GPS-Denied Navigation    ● ACTIVE      Autonomy · Computer Vision
+Ground Control Station          ● ACTIVE      C++ · Qt/QML · Multi-vehicle
+FreeRTOS Flight Controller      ◐ IN DEV      Embedded C · RTOS · Control
+```
+
+<br/>
+
+### `// SERVICE RECORD`
+
+**R&D Software Engineer — Tornex** &nbsp;·&nbsp; `NOV 2025 — PRESENT` &nbsp;·&nbsp; Cairo
+- Lead developer of a ground control station built from the ground up for fixed-wing, multicopter and VTOL aircraft
+- Multi-vehicle support, mission planning with geofences and safe points, live map display from telemetry
+- Multithreaded telemetry pipeline with full flight logging and replay
+- Software-in-the-loop validation in Gazebo before every flight test; hands-on avionics and payload integration
+
+**ICMTC 2025 — UAV Challenge** &nbsp;·&nbsp; 9th International Competition, Military Technical College
+- 🥇 **1st place nationally** &nbsp;·&nbsp; 🥈 **2nd place globally**
+
+**BSc Computer Engineering — [AASTMT](https://aast.edu/en/index.php)** &nbsp;·&nbsp; `2025`
+
+<br/>
+
+### `// SYSTEMS & TOOLING`
+
+<table>
+  <tr>
+    <td width="190"><code>FLIGHT / EMBEDDED</code></td>
+    <td>
+      <img src="https://img.shields.io/badge/C++-0A0A0A?style=flat-square&logo=cplusplus&logoColor=E8E8E8" />
+      <img src="https://img.shields.io/badge/C-0A0A0A?style=flat-square&logo=c&logoColor=E8E8E8" />
+      <img src="https://img.shields.io/badge/FreeRTOS-0A0A0A?style=flat-square&logo=freertos&logoColor=E8E8E8" />
+      <img src="https://img.shields.io/badge/PX4-0A0A0A?style=flat-square&logo=px4&logoColor=E8E8E8" />
+      <img src="https://img.shields.io/badge/ArduPilot-0A0A0A?style=flat-square" />
+      <img src="https://img.shields.io/badge/MAVLink-0A0A0A?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td><code>GROUND SYSTEMS</code></td>
+    <td>
+      <img src="https://img.shields.io/badge/Qt%20%2F%20QML-0A0A0A?style=flat-square&logo=qt&logoColor=E8E8E8" />
+      <img src="https://img.shields.io/badge/Svelte-0A0A0A?style=flat-square&logo=svelte&logoColor=E8E8E8" />
+      <img src="https://img.shields.io/badge/JavaScript-0A0A0A?style=flat-square&logo=javascript&logoColor=E8E8E8" />
+    </td>
+  </tr>
+  <tr>
+    <td><code>AUTONOMY / SIM</code></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-0A0A0A?style=flat-square&logo=python&logoColor=E8E8E8" />
+      <img src="https://img.shields.io/badge/Gazebo%20SITL-0A0A0A?style=flat-square&logo=gazebo&logoColor=E8E8E8" />
+      <img src="https://img.shields.io/badge/Raspberry%20Pi-0A0A0A?style=flat-square&logo=raspberrypi&logoColor=E8E8E8" />
+    </td>
+  </tr>
+  <tr>
+    <td><code>INFRA / TOOLING</code></td>
+    <td>
+      <img src="https://img.shields.io/badge/Linux-0A0A0A?style=flat-square&logo=linux&logoColor=E8E8E8" />
+      <img src="https://img.shields.io/badge/CMake-0A0A0A?style=flat-square&logo=cmake&logoColor=E8E8E8" />
+      <img src="https://img.shields.io/badge/GitHub%20Actions-0A0A0A?style=flat-square&logo=githubactions&logoColor=E8E8E8" />
+      <img src="https://img.shields.io/badge/Docker-0A0A0A?style=flat-square&logo=docker&logoColor=E8E8E8" />
+      <img src="https://img.shields.io/badge/Git-0A0A0A?style=flat-square&logo=git&logoColor=E8E8E8" />
+    </td>
+  </tr>
+  <tr>
+    <td><code>ALSO FLUENT</code></td>
+    <td>
+      <img src="https://img.shields.io/badge/Rust-0A0A0A?style=flat-square&logo=rust&logoColor=E8E8E8" />
+      <img src="https://img.shields.io/badge/Java-0A0A0A?style=flat-square&logo=openjdk&logoColor=E8E8E8" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### `// TELEMETRY`
+
+<p align="center">
+  <img src="./assets/telemetry.svg" width="100%" alt="GitHub telemetry — updated daily by GitHub Actions" />
+</p>
+
+<br/>
+
+<p align="center">
+  <code>OPEN TO FLIGHT SOFTWARE · AUTONOMY · EMBEDDED ROLES — CAIRO OR RELOCATION</code>
+</p>
