@@ -22,7 +22,7 @@ I build the software that lets uncrewed aircraft fly, think, and report home —
 PROGRAM                         STATUS        DOMAIN
 ──────────────────────────────  ────────────  ──────────────────────────────
 Visual GPS-Denied Navigation    ● ACTIVE      Autonomy · Computer Vision
-Ground Control Station          ● ACTIVE      C++ · Qt/QML · Multi-vehicle
+Ground Control Station          ● ACTIVE      Multi-vehicle . Multi-threading
 FreeRTOS Flight Controller      ◐ IN DEV      Embedded C · RTOS · Control
 ```
 
